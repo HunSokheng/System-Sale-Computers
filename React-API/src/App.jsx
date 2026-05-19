@@ -11,7 +11,6 @@ function App() {
     <div>
       <div className="card">
         <h1>React API</h1>
-        <img src={heroImg} alt="Hero" className="hero-image" />
       </div>
     </div>
   )
